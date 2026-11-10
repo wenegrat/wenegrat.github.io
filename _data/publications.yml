@@ -2,11 +2,15 @@ submitted:
 - authors: <b>Whitley, V.</b>, <b>J.O. Wenegrat</b>, and L. Thomas
   title: "Submesoscale dynamics of dense overflows. Part I: Potential vorticity fluxes and symmetric instability"
   journal: <i>Journal of Physical Oceanography</i>
-  links: []
+  links: 
+  - url: https://doi.org/10.31223/X5G527
+    label: preprint
 - authors: <b>Whitley, V.</b>, <b>J.O. Wenegrat</b>, and L. Thomas
   title: "Submesoscale dynamics of dense overflows. Part II: Near-inertial wave trapping and reflection"
   journal: <i>Journal of Physical Oceanography</i>
-  links: []
+  links:
+  - url: https://doi.org/10.31223/X5BC09
+    label: preprint
 - authors: <b>Knudsen, L.</b>, <b>J.O. Wenegrat</b>, J. Hilditch, and L. Thomas
   title: Parametric subharmonic instability in the ocean bottom boundary layer.
   journal: <i>Journal of Fluid Mechanics</i>
