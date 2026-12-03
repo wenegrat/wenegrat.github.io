@@ -26,8 +26,12 @@ submitted:
 published:
 - authors: Zhang, Z. and 27 coauthors, 2026
   title: Oceanic Submesoscale Processes and their Impacts.
-  journal: <i>Nature Reviews Earth & Environment</i> in press.
-  links: []
+  journal: <i>Nature Reviews Earth & Environment</i>, doi:10.1038/s43017-026-00855-2
+  links: 
+    - url: https://www.nature.com/articles/s43017-026-00855-2
+      label: online
+    - url: ./publications/ZhangEtAl2026.pdf
+      label: pdf
 - authors: <b>Zheng, Z.</b>, <b>J.O. Wenegrat</b>, B. Fox-Kemper, <b>T. Chor</b>, and G.J. Brett, 2026
   title: Submesoscale frontogenesis drives strong finescale tracer subduction.
   journal: '<i>Journal of Geophysical Research: Oceans</i> 131, e2026JC024594, doi:10.1029/2026JC024594'
